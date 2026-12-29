@@ -1,10 +1,15 @@
-# Christopher Rivera
+<h1 align="center">Christopher Rivera</h1>
 
-**Software Developer · Robotics**
+<p align="center"><strong>Software Developer · Robotics</strong></p>
 
-Chicago, Illinois
+<p align="center">Chicago, Illinois</p>
 
-[Visit the portfolio](https://christopher-rivera.me/) · [GitHub](https://github.com/chrisriv10) · [LinkedIn](https://www.linkedin.com/in/christopher-rivera-cr/) · [Email](mailto:contact.chrisrivera@proton.me)
+<p align="center">
+  <a href="https://christopher-rivera.me/">Visit the portfolio</a> ·
+  <a href="https://github.com/chrisriv10">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/christopher-rivera-cr/">LinkedIn</a> ·
+  <a href="mailto:contact.chrisrivera@proton.me">Email</a>
+</p>
 
 [![Portfolio homepage with the blue particle sphere beside Christopher Rivera's name](images/projects/personal-website.webp)](https://christopher-rivera.me/)
 
@@ -28,13 +33,5 @@ Chicago, Illinois
 The portfolio is a single static page with English and Spanish copy and support for reduced motion. Three.js renders the particle sphere, GSAP and ScrollTrigger handle reveals, and Lenis smooths wheel scrolling. The type pairing is Instrument Serif and DM Sans.
 
 The page lives in [index.html](index.html), and the project previews are in [images/projects](images/projects). GitHub Pages serves the site at the domain in [CNAME](CNAME).
-
-### Local preview
-
-Run this from the repository root, then open [localhost:8000](http://localhost:8000/).
-
-```sh
-python -m http.server 8000
-```
 
 [MIT License](LICENSE)
