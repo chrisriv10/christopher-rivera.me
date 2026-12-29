@@ -4,15 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Christopher Rivera | Programmer, Developer &amp; Robotics</title>
-  <meta name="description" content="Christopher Rivera — programmer, web developer, and robotics leader building projects across security, games, and the web." />
+  <title>Christopher Rivera</title>
+  <meta name="description" content="Christopher Rivera is a programmer and web developer building projects in robotics, security, games, and the web." />
   <link rel="canonical" href="https://christopher-rivera.me/" />
   <meta name="theme-color" content="#05050f" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Christopher Rivera" />
   <meta property="og:url" content="https://christopher-rivera.me/" />
   <meta property="og:title" content="Christopher Rivera | Programmer, Developer &amp; Robotics" />
-  <meta property="og:description" content="Christopher Rivera — programmer, web developer, and robotics leader building projects across security, games, and the web." />
+  <meta property="og:description" content="Christopher Rivera is a programmer and web developer building projects in robotics, security, games, and the web." />
   <meta property="og:image" content="https://christopher-rivera.me/images/og.png" />
   <meta property="og:image:width" content="1731" />
   <meta property="og:image:height" content="909" />
@@ -20,14 +20,14 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@chrisriv10" />
   <meta name="twitter:title" content="Christopher Rivera | Programmer, Developer &amp; Robotics" />
-  <meta name="twitter:description" content="Christopher Rivera — programmer, web developer, and robotics leader building projects across security, games, and the web." />
+  <meta name="twitter:description" content="Christopher Rivera is a programmer and web developer building projects in robotics, security, games, and the web." />
   <meta name="twitter:image" content="https://christopher-rivera.me/images/og.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://christopher-rivera.me/",
-    "name": "Christopher Rivera — Portfolio",
+    "name": "Christopher Rivera Portfolio",
     "mainEntity": {
       "@type": "Person",
       "name": "Christopher Rivera",
@@ -72,7 +72,7 @@
   <link rel="preconnect" href="https://unpkg.com" />
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,700;1,9..40,300&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
@@ -92,7 +92,7 @@
       --surface2: #0f0f22;
       --border: rgba(100, 140, 255, 0.09);
       --text: #e4e8f5;
-      --muted: #5a6080;
+      --muted: #7a829e;
       --accent: #4a7fff;
       --accent-bright: #6b9fff;
       --accent-dim: rgba(74, 127, 255, 0.10);
@@ -142,7 +142,7 @@
     #cursor.active { opacity: .9; }
 
     /* ══════════════════════════════════════
-       SPACE CANVAS — full-page background
+       SPACE CANVAS: full-page background
     ══════════════════════════════════════ */
     #space-canvas {
       position: fixed;
@@ -179,7 +179,7 @@
     }
 
     .nav-logo {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: 1.05rem;
       letter-spacing: 0.04em;
       color: var(--text);
@@ -277,7 +277,7 @@
     }
 
     .hero h1 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(3.2rem, 8.5vw, 7.5rem);
       font-weight: 400;
       line-height: 1.04;
@@ -309,7 +309,7 @@
       align-items: center;
       gap: 8px;
       padding: 13px 28px;
-      border-radius: 100px;
+      border-radius: 8px;
       font-family: 'DM Sans', sans-serif;
       font-size: 0.875rem;
       letter-spacing: 0.03em;
@@ -321,12 +321,12 @@
       background: var(--accent);
       color: #fff;
       font-weight: 400;
-      box-shadow: 0 0 24px rgba(74, 127, 255, 0.35);
+      box-shadow: 0 0 16px rgba(74, 127, 255, 0.22);
     }
 
     .btn-primary:hover {
       background: var(--accent-bright);
-      box-shadow: 0 0 36px rgba(107, 159, 255, 0.50);
+      box-shadow: 0 0 22px rgba(107, 159, 255, 0.3);
       transform: translateY(-1px);
     }
 
@@ -377,14 +377,14 @@
     /* ── About ── */
     .about-inner {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      align-items: start;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: clamp(32px, 4vw, 64px);
+      align-items: center;
       max-width: 1800px;
     }
 
     .about h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(2rem, 4vw, 3.2rem);
       font-weight: 400;
       line-height: 1.15;
@@ -393,12 +393,16 @@
 
     .about-text {
       color: var(--muted);
-      font-size: 1.8rem;
-      margin-top: 10px;
+      font-size: clamp(1.25rem, 1.8vw, 1.65rem);
     }
 
     .about-text p+p {
       margin-top: 1.2em;
+    }
+
+    .about-text strong {
+      color: var(--text);
+      font-weight: 700;
     }
 
     .stats {
@@ -418,7 +422,7 @@
     }
 
     .stat-number {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: 2.4rem;
       color: var(--accent-bright);
       line-height: 1;
@@ -431,29 +435,38 @@
       letter-spacing: 0.04em;
     }
 
-    /* ── Extracurriculars ── */
+    /* ── Activities ── */
     .extra-heading,
     .skills-heading {
       margin-bottom: 54px;
       color: #fff;
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(2.4rem, 5vw, 5rem);
       font-weight: 400;
       line-height: 1.05;
     }
 
+    .extra {
+      padding-block: clamp(48px, 6vw, 80px);
+    }
+
+    .extra-heading {
+      margin-bottom: 32px;
+    }
+
     .extra-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 2px;
       border-radius: var(--radius);
       overflow: hidden;
     }
 
     .extra-item {
+      grid-column: span 2;
       background: var(--surface);
       position: relative;
-      padding: 40px 36px;
+      padding: 24px 26px;
       transition: background .3s;
       overflow: hidden;
       display: flex;
@@ -463,8 +476,8 @@
     }
 
     .extra-item span.fa-solid {
-      font-size: 2.2rem;
-      margin-bottom: 10px;
+      font-size: 1.8rem;
+      margin-bottom: 6px;
     }
 
     .extra-item::before {
@@ -496,15 +509,16 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--accent);
-      margin-bottom: 10px;
+      margin-bottom: 5px;
     }
 
     .extra-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: 1.35rem;
       color: #fff;
       font-weight: 400;
-      margin-bottom: 12px;
+      line-height: 1.2;
+      margin-bottom: 8px;
     }
 
     .extra-desc {
@@ -513,18 +527,46 @@
       line-height: 1.65;
     }
 
+    .extra-item-primary {
+      background: var(--surface2);
+      border-top: 1px solid var(--accent-dim);
+    }
+
+    .extra-item-compact {
+      grid-column: span 3;
+      padding: 14px 20px;
+    }
+
+    .extra-item-compact > span.fa-solid {
+      color: var(--accent-bright);
+      font-size: 1rem;
+    }
+
+    .extra-item-compact .extra-title {
+      margin-bottom: 4px;
+    }
+
     /* ── Skills ── */
+    .skills {
+      padding-bottom: clamp(60px, 7vw, 94px);
+    }
+
     .skills-list {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2px;
-      border-radius: var(--radius);
-      overflow: hidden;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
     }
 
     .skill-item {
       background: var(--surface);
-      padding: 40px 32px;
+      display: grid;
+      align-content: start;
+      justify-items: center;
+      text-align: center;
+      gap: 12px;
+      min-width: 0;
+      padding: 18px;
+      border-radius: 12px;
       transition: background .25s;
     }
 
@@ -533,40 +575,36 @@
     }
 
     .skill-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: var(--accent-dim);
-      border: 1px solid rgba(74, 127, 255, 0.18);
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-      margin-bottom: 24px;
+      gap: 8px;
+      min-height: 24px;
+      font-size: 1.35rem;
       color: var(--accent-bright);
     }
 
-    .skill-name {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.1rem;
-      color: #fff;
-      font-weight: 400;
-      margin-bottom: 10px;
+    .skill-icon svg {
+      width: 1em;
+      height: 1em;
     }
 
-    .skill-desc {
-      font-size: 0.875rem;
-      color: var(--muted);
-      line-height: 1.6;
+    .skill-name {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      font-size: clamp(.95rem, 1.5vw, 1.2rem);
+      color: #fff;
+      font-weight: 500;
+      line-height: 1.2;
     }
 
     /* ── Contact ── */
     .contact {
+      padding-top: clamp(60px, 6vw, 92px);
       text-align: center;
     }
 
     .contact h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(2.5rem, 5vw, 5rem);
       font-weight: 400;
       color: #fff;
@@ -639,13 +677,12 @@
         width: clamp(470px, 122vw, 680px);
       }
 
-      .about-inner,
-      .extra-grid {
+      .about-inner {
         grid-template-columns: 1fr;
       }
 
       .skills-list {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       footer {
@@ -675,9 +712,6 @@
         font-size: 0.78rem;
       }
 
-      .skills-list {
-        grid-template-columns: 1fr;
-      }
     }
 
     /* Mobile polish + language toggle */
@@ -906,15 +940,21 @@
       }
 
       .stats,
-      .skills-list,
       .extra-grid {
         grid-template-columns: 1fr;
       }
 
-      .stat,
-      .skill-item,
-      .extra-item {
+      .stat {
         padding: 28px 22px;
+      }
+
+      .extra-item {
+        grid-column: 1 / -1;
+        padding: 18px 20px;
+      }
+
+      .extra-item-compact {
+        padding: 12px 16px;
       }
 
       .stat-number {
@@ -1027,11 +1067,13 @@
     }
 
     .hero-three-wrap {
+      --sphere-size: min(clamp(540px, 64vw, 940px), 104svh);
       position: fixed;
-      top: -17vh;
+      /* The camera projects the sphere below the wrapper's midpoint. */
+      top: calc((100svh + var(--nav-h) - var(--sphere-size)) / 2 - var(--sphere-size) * .155);
       right: -3vw;
       z-index: 1;
-      width: clamp(540px, 64vw, 940px);
+      width: var(--sphere-size);
       aspect-ratio: 1;
       pointer-events: none;
       opacity: 1;
@@ -1132,16 +1174,11 @@
     }
 
     .projects-intro h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(2.4rem, 5vw, 5rem);
       font-weight: 400;
       line-height: 1.05;
       color: #fff;
-    }
-
-    .projects-intro h2 em {
-      color: var(--accent-bright);
-      font-style: italic;
     }
 
     .projects-intro p {
@@ -1181,7 +1218,7 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background: radial-gradient(420px circle at var(--spot-x) var(--spot-y), rgba(var(--card-rgb), .18), transparent 62%);
+      background: radial-gradient(420px circle at var(--spot-x) var(--spot-y), rgba(var(--card-rgb), .1), transparent 62%);
       opacity: var(--spot-opacity);
       transition: opacity .3s ease;
     }
@@ -1208,9 +1245,10 @@
     }
 
     .project-card-feature {
+      align-self: start;
       min-height: 250px;
-      box-shadow: 0 0 16px rgba(var(--card-rgb), 0.12), inset 0 0 16px rgba(var(--card-rgb), 0.05);
-      border-color: rgba(var(--card-rgb), 0.35);
+      box-shadow: 0 0 12px rgba(var(--card-rgb), 0.06), inset 0 0 12px rgba(var(--card-rgb), 0.03);
+      border-color: rgba(var(--card-rgb), 0.24);
     }
 
     .project-card-support {
@@ -1219,74 +1257,24 @@
 
     .project-card:hover,
     .project-card:focus-within {
-      transform: translateY(-5px);
+      transform: translateY(-3px);
       border-color: rgba(var(--card-rgb), .34);
       background: rgba(15, 15, 34, .96);
-      box-shadow: 0 18px 50px rgba(0, 0, 0, .2), 0 0 28px rgba(var(--card-rgb), .055);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, .16), 0 0 18px rgba(var(--card-rgb), .025);
     }
 
     .project-visual {
-      position: relative;
-      min-height: 90px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       overflow: hidden;
       border-bottom: 1px solid var(--border);
-      background:
-        radial-gradient(circle at 50% 50%, rgba(74, 127, 255, .18), transparent 24%),
-        linear-gradient(135deg, rgba(74, 127, 255, .08), rgba(11, 11, 26, .3));
+      background: var(--surface);
     }
 
-    .project-visual::before,
-    .project-visual::after {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 78px;
-      height: 78px;
-      border: 1px solid rgba(107, 159, 255, .12);
-      border-radius: 50%;
-      transform: translate(-50%, -50%);
-    }
-
-    .project-visual::after {
-      width: 52px;
-      height: 52px;
-    }
-
-    .project-visual i {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      z-index: 1;
-      display: grid;
-      width: 1.15em;
-      height: 1.15em;
-      place-items: center;
-      line-height: 1;
-      color: rgba(132, 216, 255, .78);
-      font-size: 1.8rem;
-      transform: translate(-50%, -50%);
-      transform-origin: center;
-      transition: transform .45s cubic-bezier(.22, 1, .36, 1), color .3s ease;
-    }
-
-    .project-card:hover .project-visual i,
-    .project-card:focus-within .project-visual i {
-      transform: translate(-50%, -50%) scale(1.03);
-      color: var(--accent-bright);
-    }
-
-    .project-number {
-      position: absolute;
-      top: 18px;
-      left: 20px;
-      color: rgba(228, 232, 245, .35);
-      font-size: .7rem;
-      letter-spacing: .16em;
-      transition: transform .4s cubic-bezier(.22, 1, .36, 1), color .3s ease;
+    .project-visual img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
     }
 
     .project-body {
@@ -1307,7 +1295,7 @@
     .project-card h3 {
       margin-bottom: 12px;
       color: #fff;
-      font-family: 'Playfair Display', serif;
+      font-family: 'Instrument Serif', Georgia, serif;
       font-size: clamp(1.35rem, 2.5vw, 2.1rem);
       font-weight: 400;
       line-height: 1.12;
@@ -1321,6 +1309,201 @@
       line-height: 1.6;
     }
 
+    .project-example {
+      margin-top: 20px;
+      border-block: 1px solid var(--border);
+    }
+
+    .project-example summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 44px;
+      padding: 8px 0;
+      list-style: none;
+      color: var(--accent-bright);
+      cursor: pointer;
+      font-size: .88rem;
+    }
+
+    .project-example summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .project-example summary:focus-visible {
+      outline: 2px solid var(--accent-bright);
+      outline-offset: 3px;
+    }
+
+    .project-example .disclosure-mark {
+      font-size: 1.15em;
+      line-height: 1;
+    }
+
+    .project-example[open] > summary .disclosure-mark,
+    .network-group[open] > summary .disclosure-mark {
+      transform: rotate(45deg);
+    }
+
+    .project-example-content {
+      display: grid;
+      gap: 10px;
+      padding-bottom: 14px;
+      color: var(--muted);
+      font-size: .85rem;
+      line-height: 1.6;
+    }
+
+    .project-example-content pre {
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--text);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .demo-control {
+      max-width: 100%;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface2);
+      color: var(--text);
+      font: inherit;
+      color-scheme: dark;
+    }
+
+    .demo-control:focus-visible,
+    .network-group summary:focus-visible {
+      outline: 2px solid var(--accent-bright);
+      outline-offset: 2px;
+    }
+
+    button.demo-control {
+      justify-self: start;
+      min-height: 44px;
+      cursor: pointer;
+    }
+
+    .project-example [hidden] {
+      display: none;
+    }
+
+    .network-demo {
+      display: grid;
+      gap: 10px;
+      padding: 12px;
+      border: 1px solid #303943;
+      border-radius: 8px;
+      background: #0d1117;
+      color: #e6edf3;
+      min-width: 0;
+    }
+
+    .network-toolbar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .network-toolbar label {
+      display: grid;
+      gap: 4px;
+      color: #a4adba;
+      font-size: .76rem;
+    }
+
+    .network-toolbar .demo-control {
+      width: 100%;
+      min-height: 40px;
+      padding-inline: 8px;
+      background: #161b22;
+      border-color: #303943;
+      color: #e6edf3;
+      font-size: .8rem;
+    }
+
+    .network-search {
+      grid-column: 1 / -1;
+    }
+
+    .network-count,
+    .network-row small,
+    .network-group small {
+      color: #a4adba;
+    }
+
+    .network-results,
+    .network-group-rows {
+      display: grid;
+      gap: 6px;
+    }
+
+    .network-row,
+    .network-group {
+      min-width: 0;
+      border-left: 3px solid var(--network-risk, #58a6ff);
+      border-radius: 5px;
+      background: #161b22;
+    }
+
+    .network-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 4px 10px;
+      padding: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .network-row small,
+    .network-group small {
+      display: block;
+    }
+
+    .network-group summary {
+      padding: 8px;
+      color: #e6edf3;
+      background: #252b32;
+      border-radius: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    .network-group-rows {
+      padding: 6px;
+    }
+
+    .network-tag {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: #212830;
+      color: var(--network-risk, #79b8ff);
+      font-size: .69rem;
+    }
+
+    .network-demo [data-risk="safe"] { --network-risk: #56d364; }
+    .network-demo [data-risk="unknown"] { --network-risk: #e3b341; }
+    .network-demo [data-risk="flagged"] { --network-risk: #ff7b72; }
+
+    @media (max-width: 380px) {
+      .network-toolbar {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .demo-transcript {
+      display: grid;
+      gap: 8px;
+    }
+
+    .demo-result {
+      margin-top: 6px;
+    }
+
     .project-tech {
       display: flex;
       flex-wrap: wrap;
@@ -1332,18 +1515,12 @@
     .project-tech li {
       padding: 5px 9px;
       border: 1px solid rgba(74, 127, 255, .14);
-      border-radius: 999px;
+      border-radius: 6px;
       background: rgba(74, 127, 255, .055);
-      color: rgba(228, 232, 245, .62);
+      color: rgba(228, 232, 245, .74);
       font-size: .68rem;
       letter-spacing: .04em;
       transition: transform .4s cubic-bezier(.22, 1, .36, 1), border-color .3s ease, background-color .3s ease, color .3s ease;
-    }
-
-    .project-card:hover .project-number,
-    .project-card:focus-within .project-number {
-      transform: translate(2px, -2px);
-      color: rgba(228, 232, 245, .54);
     }
 
     .project-card:hover h3,
@@ -1465,7 +1642,6 @@
       }
 
       .hero-three-wrap {
-        top: -9vh;
         right: -24vw;
       }
     }
@@ -1487,10 +1663,6 @@
         min-height: 250px;
       }
 
-      .project-card-feature .project-visual,
-      .project-visual {
-        min-height: 90px;
-      }
     }
 
     @media (max-width: 700px) {
@@ -1576,7 +1748,10 @@
         font-size: clamp(2.3rem, 12vw, 3.5rem);
       }
 
-      .extra-heading,
+      .extra-heading {
+        margin-bottom: 24px;
+      }
+
       .skills-heading {
         margin-bottom: 40px;
       }
@@ -1589,17 +1764,14 @@
       .project-body {
         padding: 20px 18px;
       }
-
-      .project-visual {
-        min-height: 80px;
-      }
-
-      .project-visual i {
-        font-size: 1.6rem;
-      }
     }
 
     @media (max-width: 420px) {
+      .skill-item {
+        gap: 8px;
+        padding: 14px 12px;
+      }
+
       .nav-logo {
         font-size: .88rem;
       }
@@ -1645,14 +1817,10 @@
         transform: none;
       }
 
-      .project-card:hover .project-number,
-      .project-card:focus-within .project-number,
       .project-card:hover h3,
       .project-card:focus-within h3,
       .project-card:hover .project-tech li,
       .project-card:focus-within .project-tech li,
-      .project-card:hover .project-visual i,
-      .project-card:focus-within .project-visual i,
       .project-actions a:hover [aria-hidden="true"],
       .project-actions a:focus-visible [aria-hidden="true"] {
         transform: none;
@@ -1680,8 +1848,8 @@
     <div class="nav-actions">
       <ul class="nav-links">
         <li><a href="#about" data-i18n="navAbout">About</a></li>
-        <li><a href="#extra" data-i18n="navActivities">Activities</a></li>
         <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#extra" data-i18n="navActivities">Activities</a></li>
         <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
         <li><a href="#contact" data-i18n="navContact">Contact</a></li>
       </ul>
@@ -1696,11 +1864,11 @@
   <section class="hero" id="home" aria-label="Introduction">
     <div class="hero-glow"></div>
     <div class="hero-content">
-      <div class="hero-eyebrow">Programmer · Web Developer</div>
+      <div class="hero-eyebrow">Software Developer · Robotics</div>
       <h1><span class="hero-line"><span>Christopher</span></span><br><span class="hero-line"><span><em>Rivera.</em></span></span></h1>
-      <p class="hero-sub">Based in Chicago. - Aiming to create influence everywhere.</p>
+      <p class="hero-sub">I develop Windows and web applications while programming robots for FIRST and VEX competitions.</p>
       <div class="hero-cta">
-        <a href="#skills" class="btn btn-primary"><span data-i18n="heroSkills">Skills</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
+        <a href="#projects" class="btn btn-primary"><span data-i18n="heroProjects">View projects</span><span class="btn-arrow" aria-hidden="true">↓</span></a>
         <a href="#contact" class="btn btn-ghost"><span data-i18n="heroContact">Contact me</span><span class="btn-arrow" aria-hidden="true">↘</span></a>
       </div>
     </div>
@@ -1708,10 +1876,9 @@
 
   <!-- ── About ── -->
   <section class="about" id="about">
-    <div class="section-label">About me</div>
     <div class="about-inner">
       <div>
-        <h2 class="reveal">Ambitious,<br>driven, and<br>always learning.</h2>
+        <h2 class="reveal">A bit about me</h2>
         <div class="stats reveal">
           <div class="stat">
             <div class="stat-number">4.0 GPA</div>
@@ -1727,111 +1894,85 @@
           </div>
           <div class="stat">
             <div class="stat-number">4+</div>
-            <div class="stat-label">Years of Programming/Engineering Experience</div>
+            <div class="stat-label">Years of Programming &amp; Engineering Experience</div>
           </div>
         </div>
       </div>
       <div class="about-text">
-        <p>I'm <span style="color:var(--text);">Christopher Rivera</span>, a high school student passionate about <span
-            style="color:var(--text);">web development, programming, robotics,</span> and <span
-            style="color:var(--text);">engineering.</span>. I love diving into things that challenge me and push me to
-          grow.</p>
-        <p>Whether it's leading a team, competing, or building a project from scratch, I bring full effort to everything
-          I do.</p>
+        <p>I'm <strong>Christopher Rivera</strong>, a high school student passionate about
+          <strong>web development, programming, robotics,</strong> and <strong>engineering.</strong></p>
+        <p>Accidentally installing malware as a kid got me curious about how it works. Now, I build accessible software for a variety of purposes, ranging from <strong>cybersecurity</strong> and <strong>system maintenance</strong> to <strong>developer tooling</strong> and <strong>entertainment</strong>.</p>
         <p>Outside of school, you'll find me playing soccer, cooking, or working on personal projects.</p>
       </div>
     </div>
   </section>
 
-  <!-- ── Extracurriculars ── -->
-  <section class="extra" id="extra">
-    <h2 class="extra-heading">Extracurriculars</h2>
-    <div class="extra-grid reveal">
-
-      <div class="extra-item">
-        <span class="fa-solid fa-robot"></span>
-        <div class="extra-tag">Robotics</div>
-        <div class="extra-title">FRC Chief Executive Officer / Programming Department Member</div>
-        <div class="extra-desc">Leading with the robotics team, supporting strategy, and helping build reliable robot
-          code for competition.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-laptop-code"></span>
-        <div class="extra-tag">Coding</div>
-        <div class="extra-title">Programming</div>
-        <div class="extra-desc">Building projects, learning new languages, and using code to turn ideas into working
-          tools.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-cube"></span>
-        <div class="extra-tag">Engineering</div>
-        <div class="extra-title">CAD Design</div>
-        <div class="extra-desc">Designing and creating 3D models for various engineering projects. (Autodesk Inventor
-          Certified)</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-futbol"></span>
-        <div class="extra-tag">Athletics</div>
-        <div class="extra-title">Club Soccer</div>
-        <div class="extra-desc">Competing, training consistently, and building discipline and teamwork on and off the
-          field.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-trophy"></span>
-        <div class="extra-tag">Academic</div>
-        <div class="extra-title">National Honor Society</div>
-        <div class="extra-desc">Staying committed to scholarship, character, leadership, and service in the school
-          community.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-wrench"></span>
-        <div class="extra-tag">Technical</div>
-        <div class="extra-title">National Technical Honor Society</div>
-        <div class="extra-desc">Recognizing technical growth, career-focused learning, and a commitment to high
-          standards.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-key"></span>
-        <div class="extra-tag">Service</div>
-        <div class="extra-title">Key Club</div>
-        <div class="extra-desc">Working with others on service projects and finding practical ways to support the
-          community.</div>
-      </div>
-
-      <div class="extra-item">
-        <span class="fa-solid fa-handshake"></span>
-        <div class="extra-tag">Community</div>
-        <div class="extra-title">Community Service</div>
-        <div class="extra-desc">Giving time to local efforts, helping where needed, and learning through real-world
-          service.</div>
-      </div>
-
-    </div>
-  </section>
-
   <!-- ── Projects ── -->
   <section class="projects" id="projects">
-    <div class="section-label">Selected Projects</div>
     <div class="projects-intro">
-      <h2>Ideas shaped into<br><em>working systems.</em></h2>
+      <h2>Projects</h2>
       <p>Selected builds across security, games, robotics, and the web.</p>
     </div>
     <div class="projects-grid">
       <article class="project-card project-card-feature project-soterios" data-project="0">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">01</span>
-          <i class="fa-solid fa-shield-halved"></i>
+          <img src="images/projects/soterios.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Featured · Open Source</div>
           <h3>Soterios</h3>
           <p class="project-desc">An open-source, local-first desktop security suite for malware scanning, system audits, and maintenance.</p>
+          <details class="project-example">
+            <summary><span data-i18n="soteriosExample">Try the Network Monitor</span><span class="disclosure-mark" aria-hidden="true">+</span></summary>
+            <div class="project-example-content">
+              <p data-i18n="soteriosExampleBody">Explore a snapshot of sample traffic. Switch to Technical View to see the local address and connection state.</p>
+              <div class="network-demo">
+                <strong data-i18n="networkActive">Active Connections</strong>
+                <form class="network-toolbar" hidden>
+                  <label>
+                    <span data-i18n="networkView">View</span>
+                    <select class="demo-control" name="view">
+                      <option value="simple" data-i18n="networkSimple">Simple View</option>
+                      <option value="technical" data-i18n="networkTechnical">Technical View</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span data-i18n="networkLayout">Layout</span>
+                    <select class="demo-control" name="layout">
+                      <option value="grouped" data-i18n="networkGrouped">Group by Process</option>
+                      <option value="flat" data-i18n="networkFlat">Flat View</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span data-i18n="networkState">Connection state</span>
+                    <select class="demo-control" name="state">
+                      <option value="all" data-i18n="networkAllStates">All States</option>
+                      <option value="ESTABLISHED">ESTABLISHED</option>
+                      <option value="LISTEN">LISTEN</option>
+                      <option value="TIME_WAIT">TIME_WAIT</option>
+                    </select>
+                  </label>
+                  <label>
+                    <span data-i18n="networkRisk">Risk classification</span>
+                    <select class="demo-control" name="risk">
+                      <option value="all" data-i18n="networkAllRisks">All Risk Levels</option>
+                      <option value="safe" data-i18n="networkSafe">Low concern</option>
+                      <option value="unknown" data-i18n="networkUnknown">Unverified</option>
+                      <option value="flagged" data-i18n="networkFlagged">Flagged</option>
+                    </select>
+                  </label>
+                  <label class="network-search">
+                    <span data-i18n="networkSearch">Search by process, IP, port, or PID</span>
+                    <input class="demo-control" name="search" type="search" autocomplete="off">
+                  </label>
+                </form>
+                <small class="network-count" role="status"></small>
+                <div class="network-results">
+                  <p data-i18n="networkFallback">Sample connection: browser.exe → 192.0.2.24:443</p>
+                </div>
+              </div>
+            </div>
+          </details>
           <ul class="project-tech" aria-label="Technologies"><li>JavaScript</li><li>Electron</li><li>Node.js</li></ul>
           <div class="project-actions">
             <a href="https://github.com/chrisriv10/Soterios" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
@@ -1839,13 +1980,50 @@
         </div>
       </article>
 
-      <article class="project-card project-card-feature project-isles" data-project="1">
+      <article class="project-card project-card-feature project-recurspec" data-project="9">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">02</span>
-          <i class="fa-solid fa-gamepad"></i>
+          <img src="images/projects/recurspec.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
-          <div class="project-kicker">Featured · Game</div>
+          <div class="project-kicker">Featured · Developer Tool · Testing</div>
+          <h3>RecurSpec</h3>
+          <p class="project-desc">A testing tool for checking whether CLI error messages guide users through recovery that actually fixes the original problem.</p>
+          <details class="project-example">
+            <summary><span data-i18n="recurspecExample">Try a CLI recovery test</span><span class="disclosure-mark" aria-hidden="true">+</span></summary>
+            <div class="project-example-content">
+              <p data-i18n="recurspecExampleBody">Walk through RecurSpec’s starter test with a simulated terminal. The test only passes if the original command works after recovery.</p>
+              <div class="demo-transcript" role="log">
+                <pre data-recovery-step><code lang="en">$ node deploy.mjs
+Project not initialized. Run `node init.mjs` to create it.</code></pre>
+                <pre data-recovery-step><code lang="en">$ node init.mjs
+Initialized.</code></pre>
+                <div data-recovery-step>
+                  <pre><code lang="en">$ node deploy.mjs
+Deployed successfully.</code></pre>
+                  <p class="demo-result" data-i18n="demoRecoveryPassed">Recovery passed. The original command exited successfully after the retry.</p>
+                </div>
+              </div>
+              <button class="demo-control" type="button" data-recovery-next hidden>
+                <span data-recovery-label data-i18n="demoRunDeploy">Run deploy</span>
+                <span data-recovery-label data-i18n="demoRunRecovery" hidden>Apply suggested fix</span>
+                <span data-recovery-label data-i18n="demoRetryDeploy" hidden>Retry deploy</span>
+                <span data-recovery-label data-i18n="demoReset" hidden>Reset demo</span>
+              </button>
+            </div>
+          </details>
+          <ul class="project-tech" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>GitHub Actions</li></ul>
+          <div class="project-actions">
+            <a href="https://github.com/chrisriv10/RecurSpec" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card-support project-isles" data-project="1">
+        <div class="project-visual" aria-hidden="true">
+          <img src="images/projects/isles-of-inconstance.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <div class="project-kicker">Game</div>
           <h3>Isles of Inconstance</h3>
           <p class="project-desc">Farm, fight, and explore an island where every crop, animal, and world is procedurally generated.</p>
           <ul class="project-tech" aria-label="Technologies"><li>Godot</li><li>GDScript</li><li>Procedural Generation</li></ul>
@@ -1856,10 +2034,24 @@
         </div>
       </article>
 
+      <article class="project-card project-card-support project-planetfall" data-project="7">
+        <div class="project-visual" aria-hidden="true">
+          <img src="images/projects/planetfall.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
+        </div>
+        <div class="project-body">
+          <div class="project-kicker">Game · Multiplayer</div>
+          <h3>Planetfall</h3>
+          <p class="project-desc">A browser-based 3D party game on spherical planets. Run, grapple, repair, and blast rivals to become the last pilot standing.</p>
+          <ul class="project-tech" aria-label="Technologies"><li>TypeScript</li><li>Three.js</li><li>Socket.IO</li></ul>
+          <div class="project-actions">
+            <a href="https://github.com/chrisriv10/Planetfall" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
       <article class="project-card project-card-support" data-project="2">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">03</span>
-          <i class="fa-solid fa-robot"></i>
+          <img src="images/projects/frc-2151.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Robotics · Web</div>
@@ -1875,8 +2067,7 @@
 
       <article class="project-card project-card-support" data-project="3">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">04</span>
-          <i class="fa-solid fa-globe"></i>
+          <img src="images/projects/personal-website.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Interactive · Web</div>
@@ -1885,15 +2076,14 @@
           <ul class="project-tech" aria-label="Technologies"><li>Three.js</li><li>GSAP</li><li>Lenis</li></ul>
           <div class="project-actions">
             <a href="https://christopher-rivera.me" target="_blank" rel="noopener noreferrer"><span class="project-live-label">View site</span><span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/chrisriv10/chrisriv10.github.io" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/chrisriv10/christopher-rivera.me" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
 
       <article class="project-card project-card-support project-codebase" data-project="4">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">05</span>
-          <i class="fa-solid fa-city"></i>
+          <img src="images/projects/codebase-colony.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Developer Tool · Desktop</div>
@@ -1908,8 +2098,7 @@
 
       <article class="project-card project-card-support project-webburrow" data-project="5">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">06</span>
-          <i class="fa-solid fa-bookmark"></i>
+          <img src="images/projects/web-burrow.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Desktop · 3D Web</div>
@@ -1924,8 +2113,7 @@
 
       <article class="project-card project-card-support project-loscimientos" data-project="6">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">07</span>
-          <i class="fa-solid fa-music"></i>
+          <img src="images/projects/los-cimientos.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">Business · Web</div>
@@ -1938,31 +2126,14 @@
         </div>
       </article>
 
-      <article class="project-card project-card-support project-planetfall" data-project="7">
-        <div class="project-visual" aria-hidden="true">
-          <span class="project-number">08</span>
-          <i class="fa-solid fa-meteor"></i>
-        </div>
-        <div class="project-body">
-          <div class="project-kicker">Game · Multiplayer</div>
-          <h3>Planetfall</h3>
-          <p class="project-desc">A browser-based 3D party game on spherical planets — run, grapple, repair, and blast rivals in chaotic last-pilot-standing matches.</p>
-          <ul class="project-tech" aria-label="Technologies"><li>TypeScript</li><li>Three.js</li><li>Socket.IO</li></ul>
-          <div class="project-actions">
-            <a href="https://github.com/chrisriv10/Planetfall" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
       <article class="project-card project-card-support project-journeybread" data-project="8">
         <div class="project-visual" aria-hidden="true">
-          <span class="project-number">09</span>
-          <i class="fa-solid fa-wheat-awn"></i>
+          <img src="images/projects/journey-to-bread.webp" alt="" width="960" height="540" loading="lazy" decoding="async">
         </div>
         <div class="project-body">
           <div class="project-kicker">WebGL · Experience</div>
           <h3>Journey to Bread</h3>
-          <p class="project-desc">A scroll-driven WebGL passage from field to finished loaf — nine deliberate transformations following one grain through mill, dough, and fire.</p>
+          <p class="project-desc">A scroll-driven WebGL experience that follows one grain from field to finished loaf through nine transformations.</p>
           <ul class="project-tech" aria-label="Technologies"><li>Three.js</li><li>GSAP</li><li>TypeScript</li></ul>
           <div class="project-actions">
             <a href="https://chrisriv10.github.io/JourneytoBread/" target="_blank" rel="noopener noreferrer"><span class="project-live-label">View experience</span><span aria-hidden="true">↗</span></a>
@@ -1970,97 +2141,165 @@
           </div>
         </div>
       </article>
+    </div>
+  </section>
 
-      <article class="project-card project-card-support project-recurspec" data-project="9">
-        <div class="project-visual" aria-hidden="true">
-          <span class="project-number">10</span>
-          <i class="fa-solid fa-route"></i>
-        </div>
-        <div class="project-body">
-          <div class="project-kicker">Developer Tool · Testing</div>
-          <h3>RecurSpec</h3>
-          <p class="project-desc">A testing tool for checking whether CLI error messages guide users through recovery that actually fixes the original problem.</p>
-          <ul class="project-tech" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>GitHub Actions</li></ul>
-          <div class="project-actions">
-            <a href="https://github.com/chrisriv10/RecurSpec" target="_blank" rel="noopener noreferrer"><span class="project-source-label">View on GitHub</span><span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
+  <!-- ── Activities ── -->
+  <section class="extra" id="extra">
+    <h2 class="extra-heading">Activities</h2>
+    <div class="extra-grid reveal">
+
+      <div class="extra-item extra-item-primary">
+        <span class="fa-solid fa-robot"></span>
+        <div class="extra-tag">Robotics</div>
+        <div class="extra-title">FRC CEO / Co-Captain</div>
+        <div class="extra-desc">Leading with the robotics team, supporting strategy, and helping build reliable robot
+          code for competition.</div>
+      </div>
+
+      <div class="extra-item extra-item-primary">
+        <span class="fa-solid fa-gears"></span>
+        <div class="extra-tag">Robotics</div>
+        <div class="extra-title">VEX Robotics</div>
+        <div class="extra-desc">Programming the team’s VEX competition robot and keeping the engineering notebook up to date as the design evolves.</div>
+      </div>
+
+      <div class="extra-item extra-item-primary">
+        <span class="fa-solid fa-laptop-code"></span>
+        <div class="extra-tag">Coding</div>
+        <div class="extra-title">Programming</div>
+        <div class="extra-desc">Building open-source tools and contributing code to other projects.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-graduation-cap"></span>
+        <div class="extra-tag">College &amp; Careers</div>
+        <div class="extra-title">BigFuture Ambassador</div>
+        <div class="extra-desc">Sharing college and career planning resources with other students.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-cube"></span>
+        <div class="extra-tag">Engineering</div>
+        <div class="extra-title">CAD Design</div>
+        <div class="extra-desc">Designing and creating 3D models for various engineering projects. (Autodesk Inventor
+          Certified)</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-futbol"></span>
+        <div class="extra-tag">Athletics</div>
+        <div class="extra-title">Club Soccer</div>
+        <div class="extra-desc">Competing, training consistently, and building discipline and teamwork on and off the
+          field.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-trophy"></span>
+        <div class="extra-tag">Academic</div>
+        <div class="extra-title">National Honor Society</div>
+        <div class="extra-desc">Staying committed to scholarship, character, leadership, and service in the school
+          community.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-wrench"></span>
+        <div class="extra-tag">Technical</div>
+        <div class="extra-title">National Technical Honor Society</div>
+        <div class="extra-desc">Recognizing technical growth, career-focused learning, and a commitment to high
+          standards.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-key"></span>
+        <div class="extra-tag">Service</div>
+        <div class="extra-title">Key Club</div>
+        <div class="extra-desc">Working with others on service projects and finding practical ways to support the
+          community.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-handshake"></span>
+        <div class="extra-tag">Community</div>
+        <div class="extra-title">Community Service</div>
+        <div class="extra-desc">Giving time to local efforts, helping where needed, and learning through real-world
+          service.</div>
+      </div>
+
+      <div class="extra-item extra-item-compact">
+        <span class="fa-solid fa-comments"></span>
+        <div class="extra-tag">Student Leadership</div>
+        <div class="extra-title">Principal’s Student Advisory Board Member</div>
+        <div class="extra-desc">Working with the principal, school administrators, and other student members to improve the school experience.</div>
+      </div>
+
     </div>
   </section>
 
   <!-- ── Skills ── -->
   <section class="skills" id="skills">
-    <h2 class="skills-heading">My Skills</h2>
+    <h2 class="skills-heading">Skills</h2>
     <div class="skills-list reveal">
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
-        <div class="skill-name">Java & Kotlin</div>
-        <div class="skill-desc">Building structured, object-oriented applications for robotics, desktop, and backend systems.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-brands fa-java"></i></div>
+        <div class="skill-name">Java</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
-        <div class="skill-name">TypeScript & JavaScript</div>
-        <div class="skill-desc">Developing type-safe, scalable front-end and full-stack applications with modern tooling.</div>
+        <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></div>
+        <div class="skill-name">TypeScript &amp; JavaScript</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-brands fa-python"></i></div>
         <div class="skill-name">Python</div>
-        <div class="skill-desc">Automating workflows, scripting robotics controls, and building data-driven tools.</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-brands fa-c"></i></div>
-        <div class="skill-name">C++ & Systems</div>
-        <div class="skill-desc">Writing performance-critical code for robotics, game engines, and embedded contexts.</div>
+        <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></svg></div>
+        <div class="skill-name">C++ &amp; Systems</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
-        <div class="skill-name">Web Fundamentals</div>
-        <div class="skill-desc">Crafting semantic HTML, responsive CSS layouts, and accessible interfaces from the ground up.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-desktop"></i></div>
+        <div class="skill-name">Desktop Development</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
-        <div class="skill-name">CI/CD & DevOps</div>
-        <div class="skill-desc">Automating builds, tests, and deployments with GitHub Actions and modern tooling.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></div>
+        <div class="skill-name">Full-Stack Development</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
-        <div class="skill-name">Git & Version Control</div>
-        <div class="skill-desc">Managing repositories, branching strategies, and collaborative workflows across teams.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="skill-name">Cybersecurity</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
-        <div class="skill-name">Problem Solving & Debugging</div>
-        <div class="skill-desc">Deconstructing complex issues, tracing root causes, and iterating until the solution sticks.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-robot"></i></div>
+        <div class="skill-name">Robotics &amp; Controls</div>
       </div>
-
       <div class="skill-item">
-        <div class="skill-icon"><i class="fa-solid fa-user-tie"></i></div>
-        <div class="skill-name">Leadership & Teamwork</div>
-        <div class="skill-desc">Guiding teams, coordinating cross-functional efforts, and delivering projects through collaboration.</div>
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-cube"></i></div>
+        <div class="skill-name">3D Graphics &amp; Simulation</div>
       </div>
-
+      <div class="skill-item">
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></div>
+        <div class="skill-name">CAD &amp; 3D Modeling</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon" aria-hidden="true"><i class="fa-brands fa-git-alt"></i></div>
+        <div class="skill-name">Git &amp; Open Source</div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon" aria-hidden="true"><i class="fa-solid fa-database"></i></div>
+        <div class="skill-name">Databases &amp; APIs</div>
+      </div>
     </div>
   </section>
 
   <!-- ── Contact ── -->
   <section class="contact" id="contact">
     <div class="section-label contact-label">Contact Me</div>
-    <h2 class="reveal">Let's connect<br>and do something <em>great</em>.</h2>
+    <h2 class="reveal">Let's connect.</h2>
     <p class="reveal">Have an opportunity, idea, or just want to talk? I'm always open to a good conversation.</p>
     <div class="contact-links reveal">
-      <a href="mailto:chrisrivera.5128@gmail.com" class="btn btn-primary" aria-label="Send email to Christopher Rivera">chrisrivera.5128@gmail.com ↗</a>
+      <a href="mailto:contact.chrisrivera@proton.me" class="btn btn-primary" aria-label="Send email to Christopher Rivera">contact.chrisrivera@proton.me ↗</a>
       <a href="https://github.com/chrisriv10" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Christopher Rivera on GitHub (opens in new tab)">GitHub <span class="btn-arrow" aria-hidden="true">↗</span></a>
       <a href="https://www.linkedin.com/in/christopher-rivera-cr/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Christopher Rivera on LinkedIn (opens in new tab)">LinkedIn <span class="btn-arrow" aria-hidden="true">↗</span></a>
-      <a href="https://instagram.com/chrisriv_10" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Christopher Rivera on Instagram (opens in new tab)">Instagram <span class="btn-arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
 
@@ -2164,111 +2403,179 @@
       const translations = {
         en: {
           navAbout: 'About', navActivities: 'Activities', navProjects: 'Projects', navSkills: 'Skills', navContact: 'Contact',
-          heroEyebrow: 'Programmer · Web Developer',
-          heroSub: 'Based in Chicago. Aiming to create influence everywhere.',
-          heroSkills: 'Skills', heroContact: 'Contact me',
-          aboutLabel: 'About me',
-          aboutTitle: 'Ambitious,<br>driven, and<br>always learning.',
-          statSchool: 'Proviso Mathematics & Science Academy', statAwards: 'Awards Won', statLanguages: 'Languages & Frameworks', statYears: 'Years of Programming/Engineering Experience',
-          aboutP1: "I'm <span style=\"color:var(--text);\">Christopher Rivera</span>, a high school student passionate about <span style=\"color:var(--text);\">web development, programming, robotics,</span> and <span style=\"color:var(--text);\">engineering.</span> I love diving into things that challenge me and push me to grow.",
-          aboutP2: "Whether it's leading a team, competing, or building a project from scratch, I bring full effort to everything I do.",
+          heroEyebrow: 'Software Developer · Robotics',
+          heroSub: 'I develop Windows and web applications while programming robots for FIRST and VEX competitions.',
+          heroProjects: 'View projects', heroContact: 'Contact me',
+          soteriosExample: 'Try the Network Monitor',
+          soteriosExampleBody: 'Explore a snapshot of sample traffic. Switch to Technical View to see the local address and connection state.',
+          networkActive: 'Active Connections',
+          networkView: 'View',
+          networkLayout: 'Layout',
+          networkSimple: 'Simple View',
+          networkTechnical: 'Technical View',
+          networkGrouped: 'Group by Process',
+          networkFlat: 'Flat View',
+          networkState: 'Connection state',
+          networkRisk: 'Risk classification',
+          networkAllStates: 'All States',
+          networkAllRisks: 'All Risk Levels',
+          networkSafe: 'Low concern',
+          networkUnknown: 'Unverified',
+          networkFlagged: 'Flagged',
+          networkSearch: 'Search by process, IP, port, or PID',
+          networkFallback: 'Sample connection: browser.exe → 192.0.2.24:443',
+          networkCount: '{visible} of {total} sample connections',
+          networkEmpty: 'No sample connections match these filters.',
+          networkGroupInfo: '{count} connections · Low concern: {safe} · Unverified: {unknown} · Flagged: {flagged}',
+          networkLocal: 'Local',
+          networkListening: 'No remote endpoint',
+          recurspecExample: 'Try a CLI recovery test',
+          recurspecExampleBody: 'Walk through RecurSpec’s starter test with a simulated terminal. The test only passes if the original command works after recovery.',
+          demoRunDeploy: 'Run deploy',
+          demoRunRecovery: 'Apply suggested fix',
+          demoRetryDeploy: 'Retry deploy',
+          demoReset: 'Reset demo',
+          demoRecoveryPassed: 'Recovery passed. The original command exited successfully after the retry.',
+          aboutTitle: 'A bit about me',
+          statSchool: 'Proviso Mathematics & Science Academy', statAwards: 'Awards Won', statLanguages: 'Languages & Frameworks', statYears: 'Years of Programming & Engineering Experience',
+          aboutP1: "I'm <strong>Christopher Rivera</strong>, a high school student passionate about <strong>web development, programming, robotics,</strong> and <strong>engineering.</strong>",
+          aboutP2: 'Accidentally installing malware as a kid got me curious about how it works. Now, I build accessible software for a variety of purposes, ranging from <strong>cybersecurity</strong> and <strong>system maintenance</strong> to <strong>developer tooling</strong> and <strong>entertainment</strong>.',
           aboutP3: "Outside of school, you'll find me playing soccer, cooking, or working on personal projects.",
-          extraLabel: 'Extracurriculars',
+          extraLabel: 'Activities',
           extra: [
-            ['Robotics', 'FRC Chief Executive Officer / Programming Department Member', 'Leading with the robotics team, supporting strategy, and helping build reliable robot code for competition.'],
-            ['Coding', 'Programming', 'Building projects, learning new languages, and using code to turn ideas into working tools.'],
+            ['Robotics', 'FRC CEO / Co-Captain', 'Leading with the robotics team, supporting strategy, and helping build reliable robot code for competition.'],
+            ['Robotics', 'VEX Robotics', 'Programming the team’s VEX competition robot and keeping the engineering notebook up to date as the design evolves.'],
+            ['Coding', 'Programming', 'Building open-source tools and contributing code to other projects.'],
+            ['College & Careers', 'BigFuture Ambassador', 'Sharing college and career planning resources with other students.'],
             ['Engineering', 'CAD Design', 'Designing and creating 3D models for various engineering projects. (Autodesk Inventor Certified)'],
             ['Athletics', 'Club Soccer', 'Competing, training consistently, and building discipline and teamwork on and off the field.'],
             ['Academic', 'National Honor Society', 'Staying committed to scholarship, character, leadership, and service in the school community.'],
             ['Technical', 'National Technical Honor Society', 'Recognizing technical growth, career-focused learning, and a commitment to high standards.'],
             ['Service', 'Key Club', 'Working with others on service projects and finding practical ways to support the community.'],
-            ['Community', 'Community Service', 'Giving time to local efforts, helping where needed, and learning through real-world service.']
+            ['Community', 'Community Service', 'Giving time to local efforts, helping where needed, and learning through real-world service.'],
+            ['Student Leadership', 'Principal’s Student Advisory Board Member', 'Working with the principal, school administrators, and other student members to improve the school experience.']
           ],
-          projectsLabel: 'Selected Projects',
-          projectsTitle: 'Ideas shaped into<br><em>working systems.</em>',
+          projectsTitle: 'Projects',
           projectsIntro: 'Selected builds across security, games, robotics, and the web.',
           projects: [
             { kicker: 'Featured · Open Source', desc: 'An open-source, local-first desktop security suite for malware scanning, system audits, and maintenance.', live: '', source: 'View on GitHub' },
-            { kicker: 'Featured · Game', desc: 'Farm, fight, and explore an island where every crop, animal, and world is procedurally generated.', live: 'Play game', source: 'View on GitHub' },
+            { kicker: 'Game', desc: 'Farm, fight, and explore an island where every crop, animal, and world is procedurally generated.', live: 'Play game', source: 'View on GitHub' },
             { kicker: 'Robotics · Web', desc: 'The official website for FRC Team 2151, built to share the team, its work, and its competition story.', live: 'View site', source: 'View on GitHub' },
             { title: 'Personal Website', kicker: 'Interactive · Web', desc: 'An interactive personal portfolio combining a cosmic visual system with WebGL and scroll-directed motion.', live: 'View site', source: 'View on GitHub' },
             { title: 'Codebase Colony', kicker: 'Developer Tool · Desktop', desc: 'A developer-tool and game hybrid that turns a real repository into an explorable isometric settlement.', live: '', source: 'View on GitHub' },
             { title: 'Web Burrow', kicker: 'Desktop · 3D Web', desc: 'A local-first 3D space that turns bookmarks into a cozy world you can explore and organize.', live: '', source: 'View on GitHub' },
             { title: 'Los Cimientos Website', kicker: 'Business · Web', desc: 'An event website for Los Cimientos de Chicago, built to showcase the group and make booking easier.', live: '', source: 'View on GitHub' },
-            { title: 'Planetfall', kicker: 'Game · Multiplayer', desc: 'A browser-based 3D party game on spherical planets — run, grapple, repair, and blast rivals in chaotic last-pilot-standing matches.', live: '', source: 'View on GitHub' },
-            { title: 'Journey to Bread', kicker: 'WebGL · Experience', desc: 'A scroll-driven WebGL passage from field to finished loaf — nine deliberate transformations following one grain through mill, dough, and fire.', live: 'View experience', source: 'View on GitHub' },
-            { title: 'RecurSpec', kicker: 'Developer Tool · Testing', desc: 'A testing tool for checking whether CLI error messages guide users through recovery that actually fixes the original problem.', live: '', source: 'View on GitHub' }
+            { title: 'Planetfall', kicker: 'Game · Multiplayer', desc: 'A browser-based 3D party game on spherical planets. Run, grapple, repair, and blast rivals to become the last pilot standing.', live: '', source: 'View on GitHub' },
+            { title: 'Journey to Bread', kicker: 'WebGL · Experience', desc: 'A scroll-driven WebGL experience that follows one grain from field to finished loaf through nine transformations.', live: 'View experience', source: 'View on GitHub' },
+            { title: 'RecurSpec', kicker: 'Featured · Developer Tool · Testing', desc: 'A testing tool for checking whether CLI error messages guide users through recovery that actually fixes the original problem.', live: '', source: 'View on GitHub' }
           ],
           techLabel: 'Technologies',
-          skillsLabel: 'My Skills',
+          skillsLabel: 'Skills',
           skills: [
-            ['Java & Kotlin', 'Building structured, object-oriented applications for robotics, desktop, and backend systems.'],
-            ['TypeScript & JavaScript', 'Developing type-safe, scalable front-end and full-stack applications with modern tooling.'],
-            ['Python', 'Automating workflows, scripting robotics controls, and building data-driven tools.'],
-            ['C++ & Systems', 'Writing performance-critical code for robotics, game engines, and embedded contexts.'],
-            ['Web Fundamentals', 'Crafting semantic HTML, responsive CSS layouts, and accessible interfaces from the ground up.'],
-            ['CI/CD & DevOps', 'Automating builds, tests, and deployments with GitHub Actions and modern tooling.'],
-            ['Git & Version Control', 'Managing repositories, branching strategies, and collaborative workflows across teams.'],
-            ['Problem Solving & Debugging', 'Deconstructing complex issues, tracing root causes, and iterating until the solution sticks.'],
-            ['Leadership & Teamwork', 'Guiding teams, coordinating cross-functional efforts, and delivering projects through collaboration.']
+            'Java',
+            'TypeScript & JavaScript',
+            'Python',
+            'C++ & Systems',
+            'Desktop Development',
+            'Full-Stack Development',
+            'Cybersecurity',
+            'Robotics & Controls',
+            '3D Graphics & Simulation',
+            'CAD & 3D Modeling',
+            'Git & Open Source',
+            'Databases & APIs'
           ],
           contactLabel: 'Contact Me',
-          contactTitle: "Let's connect<br>and do something <em>great</em>.",
+          contactTitle: "Let's connect.",
           contactText: "Have an opportunity, idea, or just want to talk? I'm always open to a good conversation.",
           backTop: 'Back to top'
         },
         es: {
           navAbout: 'Sobre mí', navActivities: 'Actividades', navProjects: 'Proyectos', navSkills: 'Habilidades', navContact: 'Contacto',
-          heroEyebrow: 'Programador · Desarrollador web',
-          heroSub: 'Basado en Chicago. Buscando crear influencia en todas partes.',
-          heroSkills: 'Habilidades', heroContact: 'Contáctame',
-          aboutLabel: 'Sobre mí',
-          aboutTitle: 'Ambicioso,<br>dedicado y<br>siempre aprendiendo.',
+          heroEyebrow: 'Desarrollador de software · Robótica',
+          heroSub: 'Desarrollo aplicaciones para Windows y la web mientras programo robots para las competiciones de FIRST y VEX.',
+          heroProjects: 'Ver proyectos', heroContact: 'Contáctame',
+          soteriosExample: 'Prueba el monitor de red',
+          soteriosExampleBody: 'Explora una muestra de tráfico simulado. Cambia a la vista técnica para ver la dirección local y el estado de la conexión.',
+          networkActive: 'Conexiones activas',
+          networkView: 'Vista',
+          networkLayout: 'Organización',
+          networkSimple: 'Vista simple',
+          networkTechnical: 'Vista técnica',
+          networkGrouped: 'Agrupar por proceso',
+          networkFlat: 'Vista de lista',
+          networkState: 'Estado de la conexión',
+          networkRisk: 'Clasificación de riesgo',
+          networkAllStates: 'Todos los estados',
+          networkAllRisks: 'Todos los niveles de riesgo',
+          networkSafe: 'Preocupación baja',
+          networkUnknown: 'Sin verificar',
+          networkFlagged: 'Señalada',
+          networkSearch: 'Buscar por proceso, IP, puerto o PID',
+          networkFallback: 'Conexión de ejemplo: browser.exe → 192.0.2.24:443',
+          networkCount: '{visible} de {total} conexiones de ejemplo',
+          networkEmpty: 'Ninguna conexión de ejemplo coincide con estos filtros.',
+          networkGroupInfo: '{count} conexiones · Preocupación baja: {safe} · Sin verificar: {unknown} · Señaladas: {flagged}',
+          networkLocal: 'Local',
+          networkListening: 'Sin destino remoto',
+          recurspecExample: 'Prueba una recuperación en la terminal',
+          recurspecExampleBody: 'Recorre la prueba inicial de RecurSpec en una terminal simulada. La prueba solo pasa si el comando original funciona después de la recuperación.',
+          demoRunDeploy: 'Ejecutar despliegue',
+          demoRunRecovery: 'Aplicar la solución sugerida',
+          demoRetryDeploy: 'Reintentar despliegue',
+          demoReset: 'Reiniciar la prueba',
+          demoRecoveryPassed: 'Recuperación exitosa. El comando original terminó correctamente al reintentarlo.',
+          aboutTitle: 'Un poco sobre mí',
           statSchool: 'Proviso Mathematics & Science Academy', statAwards: 'Premios ganados', statLanguages: 'Lenguajes y Frameworks', statYears: 'Años de experiencia en programación e ingeniería',
-          aboutP1: "Soy <span style=\"color:var(--text);\">Christopher Rivera</span>, un estudiante de high school apasionado por el <span style=\"color:var(--text);\">desarrollo web, la programación, la robótica</span> y la <span style=\"color:var(--text);\">ingeniería.</span> Me encanta explorar cosas que me retan y me ayudan a crecer.",
-          aboutP2: 'Ya sea liderando un equipo, compitiendo o creando un proyecto desde cero, doy mi máximo esfuerzo en todo lo que hago.',
+          aboutP1: "Soy <strong>Christopher Rivera</strong>, un estudiante de high school apasionado por el <strong>desarrollo web, la programación, la robótica</strong> y la <strong>ingeniería.</strong>",
+          aboutP2: 'De niño instalé malware por accidente y quise entender cómo funciona. Ahora desarrollo software accesible para distintos fines, desde la <strong>ciberseguridad</strong> y el <strong>mantenimiento de sistemas</strong> hasta las <strong>herramientas para desarrolladores</strong> y el <strong>entretenimiento</strong>.',
           aboutP3: 'Fuera de la escuela, me puedes encontrar jugando fútbol, cocinando o trabajando en proyectos personales.',
           extraLabel: 'Actividades',
           extra: [
-            ['Robótica', 'Director ejecutivo de FRC / Miembro del departamento de programación', 'Lidero con el equipo de robótica, apoyo la estrategia y ayudo a crear código confiable para competencias.'],
-            ['Programación', 'Programación', 'Creo proyectos, aprendo nuevos lenguajes y uso código para convertir ideas en herramientas reales.'],
+            ['Robótica', 'Director ejecutivo y cocapitán de FRC', 'Lidero con el equipo de robótica, apoyo la estrategia y ayudo a crear código confiable para competencias.'],
+            ['Robótica', 'VEX Robotics', 'Programación del robot de competición de VEX y actualización del cuaderno de ingeniería del equipo a medida que evoluciona el diseño.'],
+            ['Programación', 'Programación', 'Desarrollo herramientas de código abierto y aporto código a otros proyectos.'],
+            ['Universidad y carreras', 'Embajador de BigFuture', 'Comparto recursos de planificación universitaria y profesional con otros estudiantes.'],
             ['Ingeniería', 'Diseño CAD', 'Diseño y creo modelos 3D para varios proyectos de ingeniería. (Certificado en Autodesk Inventor)'],
             ['Atletismo', 'Fútbol de club', 'Compito, entreno con constancia y desarrollo disciplina y trabajo en equipo dentro y fuera de la cancha.'],
             ['Académico', 'National Honor Society', 'Mantengo compromiso con el estudio, el carácter, el liderazgo y el servicio en la comunidad escolar.'],
             ['Técnico', 'National Technical Honor Society', 'Reconocimiento al crecimiento técnico, aprendizaje profesional y compromiso con altos estándares.'],
             ['Servicio', 'Key Club', 'Trabajo con otros en proyectos de servicio y busco maneras prácticas de apoyar a la comunidad.'],
-            ['Comunidad', 'Servicio comunitario', 'Dedico tiempo a esfuerzos locales, ayudo donde se necesita y aprendo mediante servicio real.']
+            ['Comunidad', 'Servicio comunitario', 'Dedico tiempo a esfuerzos locales, ayudo donde se necesita y aprendo mediante servicio real.'],
+            ['Liderazgo estudiantil', 'Miembro del Consejo Consultivo Estudiantil de la Dirección', 'Colaboro con la dirección, el equipo administrativo y otros miembros estudiantiles del consejo para mejorar la experiencia escolar.']
           ],
-          projectsLabel: 'Proyectos seleccionados',
-          projectsTitle: 'Ideas convertidas en<br><em>sistemas reales.</em>',
+          projectsTitle: 'Proyectos',
           projectsIntro: 'Proyectos de seguridad, videojuegos, robótica y desarrollo web.',
           projects: [
             { kicker: 'Destacado · Código abierto', desc: 'Una suite de seguridad de escritorio, local y de código abierto para análisis de malware, auditorías del sistema y mantenimiento.', live: '', source: 'Ver en GitHub' },
-            { kicker: 'Destacado · Videojuego', desc: 'Cultiva, combate y explora una isla donde cada cultivo, animal y mundo se genera proceduralmente.', live: 'Jugar', source: 'Ver en GitHub' },
+            { kicker: 'Videojuego', desc: 'Cultiva, combate y explora una isla donde cada cultivo, animal y mundo se genera proceduralmente.', live: 'Jugar', source: 'Ver en GitHub' },
             { kicker: 'Robótica · Web', desc: 'El sitio web oficial del equipo FRC 2151, creado para compartir el equipo, su trabajo y su historia en competencia.', live: 'Ver sitio', source: 'Ver en GitHub' },
             { title: 'Sitio web personal', kicker: 'Interactivo · Web', desc: 'Un portafolio personal interactivo que combina un sistema visual cósmico con WebGL y movimiento dirigido por desplazamiento.', live: 'Ver sitio', source: 'Ver en GitHub' },
             { title: 'Codebase Colony', kicker: 'Herramienta · Escritorio', desc: 'Un híbrido de herramienta para desarrolladores y juego que convierte un repositorio real en un asentamiento isométrico explorable.', live: '', source: 'Ver en GitHub' },
             { title: 'Web Burrow', kicker: 'Escritorio · Web 3D', desc: 'Un espacio 3D local que convierte tus marcadores en un mundo acogedor para explorar y organizar.', live: '', source: 'Ver en GitHub' },
             { title: 'Sitio web de Los Cimientos', kicker: 'Negocio · Web', desc: 'Un sitio para eventos de Los Cimientos de Chicago, creado para mostrar el grupo y facilitar las reservas.', live: '', source: 'Ver en GitHub' },
-            { title: 'Planetfall', kicker: 'Juego · Multijugador', desc: 'Un party game 3D en el navegador sobre planetas esféricos — corre, agarra, repara y dispara a rivales en caóticos duelos al último piloto en pie.', live: '', source: 'Ver en GitHub' },
-            { title: 'Journey to Bread', kicker: 'WebGL · Experiencia', desc: 'Un recorrido WebGL guiado por scroll del campo al pan final — nueve transformaciones deliberadas siguiendo un grano por molino, masa y fuego.', live: 'Ver experiencia', source: 'Ver en GitHub' },
-            { title: 'RecurSpec', kicker: 'Herramienta · Testing', desc: 'Una herramienta para comprobar si los mensajes de error de una CLI guían a los usuarios hacia una recuperación que resuelve el problema original.', live: '', source: 'Ver en GitHub' }
+            { title: 'Planetfall', kicker: 'Juego · Multijugador', desc: 'Un juego grupal en 3D para el navegador, ambientado en planetas esféricos. Corre, usa el gancho, repara y dispara para ser el último piloto en pie.', live: '', source: 'Ver en GitHub' },
+            { title: 'Journey to Bread', kicker: 'WebGL · Experiencia', desc: 'Un recorrido WebGL guiado por el desplazamiento que sigue un grano del campo al pan recién hecho a lo largo de nueve transformaciones.', live: 'Ver experiencia', source: 'Ver en GitHub' },
+            { title: 'RecurSpec', kicker: 'Destacado · Herramienta · Testing', desc: 'Una herramienta para comprobar si los mensajes de error de una CLI guían a los usuarios hacia una recuperación que resuelve el problema original.', live: '', source: 'Ver en GitHub' }
           ],
           techLabel: 'Tecnologías',
-          skillsLabel: 'Mis habilidades',
+          skillsLabel: 'Habilidades',
           skills: [
-            ['Java y Kotlin', 'Creo aplicaciones estructuradas y orientadas a objetos para robótica, escritorio y backend.'],
-            ['TypeScript y JavaScript', 'Desarrollo aplicaciones front-end y full-stack escalables y type-safe con herramientas modernas.'],
-            ['Python', 'Automatizo flujos, escribo controles de robótica y construyo herramientas basadas en datos.'],
-            ['C++ y Sistemas', 'Escribo código crítico para rendimiento en robótica, motores de juego y contextos embebidos.'],
-            ['Fundamentos Web', 'Creo HTML semántico, layouts CSS responsivos e interfaces accesibles desde cero.'],
-            ['CI/CD y DevOps', 'Automatizo builds, tests y despliegues con GitHub Actions y herramientas modernas.'],
-            ['Git y Control de Versiones', 'Gestiono repositorios, estrategias de ramificación y flujos de trabajo colaborativos entre equipos.'],
-            ['Resolución de Problemas y Depuración', 'Desconstruyo problemas complejos, rastreo causas raíz e itero hasta que la solución funciona.'],
-            ['Liderazgo y Trabajo en Equipo', 'Guío equipos, coordino esfuerzos cross-functional y entrego proyectos mediante colaboración.']
+            'Java',
+            'TypeScript y JavaScript',
+            'Python',
+            'C++ y sistemas',
+            'Desarrollo de escritorio',
+            'Desarrollo full stack',
+            'Ciberseguridad',
+            'Robótica y control',
+            'Gráficos 3D y simulación',
+            'CAD y modelado 3D',
+            'Git y código abierto',
+            'Bases de datos y APIs'
           ],
           contactLabel: 'Contáctame',
-          contactTitle: 'Conectemos<br>y hagamos algo <em>excelente</em>.',
+          contactTitle: 'Conectemos.',
           contactText: '¿Tienes una oportunidad, una idea o solo quieres hablar? Siempre estoy abierto a una buena conversación.',
           backTop: 'Volver arriba'
         }
@@ -2292,15 +2599,14 @@
           button.setAttribute('aria-pressed', String(active));
         });
 
-        ['navAbout', 'navActivities', 'navProjects', 'navSkills', 'navContact', 'heroSkills', 'heroContact', 'backTop'].forEach((key) => {
-          document.querySelectorAll('[data-i18n="' + key + '"]').forEach((element) => {
-            element.textContent = copy[key];
-          });
+        document.querySelectorAll('[data-i18n]').forEach((element) => {
+          const value = copy[element.dataset.i18n];
+          if (value !== undefined) element.textContent = value;
         });
+        renderNetworkDemo(copy);
         setText('.hero-eyebrow', copy.heroEyebrow);
         setText('.hero-sub', copy.heroSub);
-        setText('#about .section-label', copy.aboutLabel);
-        setHTML('.about h2', copy.aboutTitle);
+        setText('.about h2', copy.aboutTitle);
         ['statSchool', 'statAwards', 'statLanguages', 'statYears'].forEach((key, index) => {
           setText('.stat:nth-child(' + (index + 1) + ') .stat-label', copy[key]);
         });
@@ -2317,11 +2623,10 @@
           item.querySelector('.extra-desc').textContent = values[2];
         });
 
-        setText('#projects .section-label', copy.projectsLabel);
-        setHTML('.projects-intro h2', copy.projectsTitle);
+        setText('.projects-intro h2', copy.projectsTitle);
         setText('.projects-intro p', copy.projectsIntro);
-        document.querySelectorAll('.project-card').forEach((card, index) => {
-          const project = copy.projects[index];
+        document.querySelectorAll('.project-card').forEach((card) => {
+          const project = copy.projects[card.dataset.project];
           if (!project) return;
           if (project.title) card.querySelector('h3').textContent = project.title;
           card.querySelector('.project-kicker').textContent = project.kicker;
@@ -2333,17 +2638,120 @@
 
         setText('#skills .skills-heading', copy.skillsLabel);
         document.querySelectorAll('.skill-item').forEach((item, index) => {
-          const values = copy.skills[index];
-          if (!values) return;
-          item.querySelector('.skill-name').textContent = values[0];
-          item.querySelector('.skill-desc').textContent = values[1];
+          item.querySelector('.skill-name').textContent = copy.skills[index];
         });
         setText('#contact .section-label', copy.contactLabel);
-        setHTML('.contact h2', copy.contactTitle);
+        setText('.contact h2', copy.contactTitle);
         setText('.contact p', copy.contactText);
         try { localStorage.setItem('preferredLanguage', language); } catch (error) { }
         if (ScrollTrigger) requestAnimationFrame(() => ScrollTrigger.refresh(true));
       }
+
+      const networkDemo = document.querySelector('.network-demo');
+      const networkToolbar = networkDemo.querySelector('form');
+      const networkFields = networkToolbar.elements;
+      const networkResults = networkDemo.querySelector('.network-results');
+      const networkCount = networkDemo.querySelector('.network-count');
+      const expandedProcesses = new Set();
+      const sampleConnections = [
+        { process: 'browser.exe', pid: 4280, local: '192.168.1.20:51432', remote: '192.0.2.24:443', host: 'example.com', state: 'ESTABLISHED', risk: 'safe' },
+        { process: 'browser.exe', pid: 4280, local: '192.168.1.20:51439', remote: '203.0.113.42:443', host: 'video.example.com', state: 'TIME_WAIT', risk: 'safe' },
+        { process: 'sync.exe', pid: 7124, local: '192.168.1.20:51508', remote: '198.51.100.18:443', host: 'sync.example.net', state: 'ESTABLISHED', risk: 'safe' },
+        { process: 'dev-server.exe', pid: 8912, local: '127.0.0.1:3000', remote: '', host: '', state: 'LISTEN', risk: 'unknown' },
+        { process: 'update-helper.exe', pid: 6620, local: '192.168.1.20:51552', remote: '203.0.113.77:443', host: '', state: 'ESTABLISHED', risk: 'unknown' },
+        { process: 'sample-client.exe', pid: 9728, local: '192.168.1.20:51560', remote: '198.51.100.57:443', host: '', state: 'ESTABLISHED', risk: 'flagged' }
+      ];
+      const networkRiskLabels = { safe: 'networkSafe', unknown: 'networkUnknown', flagged: 'networkFlagged' };
+
+      const networkText = (tag, value, className) => {
+        const element = document.createElement(tag);
+        element.textContent = value;
+        if (className) element.className = className;
+        return element;
+      };
+
+      function renderNetworkDemo(copy) {
+        const query = networkFields.search.value.trim().toLowerCase();
+        const state = networkFields.state.value;
+        const risk = networkFields.risk.value;
+        const technical = networkFields.view.value === 'technical';
+        const connections = sampleConnections.filter((connection) => {
+          const terms = Object.values(connection).join(' ').toLowerCase();
+          return terms.includes(query) &&
+            (state === 'all' || connection.state === state) &&
+            (risk === 'all' || connection.risk === risk);
+        });
+
+        networkCount.textContent = copy.networkCount
+          .replace('{visible}', connections.length)
+          .replace('{total}', sampleConnections.length);
+        networkResults.replaceChildren();
+
+        const renderRow = (connection) => {
+          const row = networkText('div', '', 'network-row');
+          row.dataset.risk = connection.risk;
+          const address = networkText('div', '');
+          const endpoint = connection.remote || copy.networkListening;
+          address.append(networkText('code', connection.host ? endpoint + ' → ' + connection.host : endpoint));
+          if (technical) {
+            address.prepend(networkText('span', connection.state + ' ', 'network-tag'));
+            address.append(networkText('small', copy.networkLocal + ' ' + connection.local +
+              ' (' + connection.process + ' · PID ' + connection.pid + ')'));
+          }
+          const badge = networkText('span', copy[networkRiskLabels[connection.risk]], 'network-tag');
+          row.append(address, badge);
+          return row;
+        };
+
+        if (!connections.length) {
+          networkResults.append(networkText('p', copy.networkEmpty));
+          return;
+        }
+
+        if (networkFields.layout.value === 'flat') {
+          networkResults.append(...connections.map(renderRow));
+          return;
+        }
+
+        const groups = new Map();
+        connections.forEach((connection) => {
+          if (!groups.has(connection.process)) groups.set(connection.process, []);
+          groups.get(connection.process).push(connection);
+        });
+        groups.forEach((rows, process) => {
+          const counts = { safe: 0, unknown: 0, flagged: 0 };
+          rows.forEach((row) => { counts[row.risk] += 1; });
+          const group = networkText('details', '', 'network-group');
+          group.dataset.risk = counts.flagged ? 'flagged' : counts.unknown ? 'unknown' : 'safe';
+          group.open = expandedProcesses.has(process) || Boolean(query);
+          const heading = networkText('div', '');
+          heading.append(networkText('code', process), networkText('small', copy.networkGroupInfo
+            .replace('{count}', rows.length)
+            .replace('{safe}', counts.safe)
+            .replace('{unknown}', counts.unknown)
+            .replace('{flagged}', counts.flagged)));
+          const summary = networkText('summary', '');
+          const indicator = networkText('span', '+', 'disclosure-mark');
+          indicator.setAttribute('aria-hidden', 'true');
+          summary.append(heading, indicator);
+          summary.addEventListener('click', () => {
+            if (group.open) expandedProcesses.delete(process);
+            else expandedProcesses.add(process);
+          });
+          group.addEventListener('toggle', () => ScrollTrigger?.refresh(true));
+          const list = networkText('div', '', 'network-group-rows');
+          list.append(...rows.map(renderRow));
+          group.append(summary, list);
+          networkResults.append(group);
+        });
+      }
+
+      networkToolbar.hidden = false;
+      networkToolbar.addEventListener('submit', (event) => event.preventDefault());
+      networkToolbar.addEventListener('input', () => {
+        renderNetworkDemo(translations[document.documentElement.lang] || translations.en);
+        ScrollTrigger?.refresh(true);
+      });
 
       document.querySelectorAll('.lang-toggle button').forEach((button) => {
         button.addEventListener('click', () => applyLanguage(button.dataset.lang));
@@ -2351,6 +2759,19 @@
       let preferredLanguage = 'en';
       try { preferredLanguage = localStorage.getItem('preferredLanguage') || 'en'; } catch (error) { }
       applyLanguage(preferredLanguage);
+
+      const recoveryButton = document.querySelector('[data-recovery-next]');
+      const recoverySteps = [...document.querySelectorAll('[data-recovery-step]')];
+      const recoveryLabels = [...recoveryButton.querySelectorAll('[data-recovery-label]')];
+      let recoveryStep = 0;
+      recoverySteps.forEach((step) => { step.hidden = true; });
+      recoveryButton.hidden = false;
+      recoveryButton.addEventListener('click', () => {
+        recoveryStep = (recoveryStep + 1) % (recoverySteps.length + 1);
+        recoverySteps.forEach((step, index) => { step.hidden = index >= recoveryStep; });
+        recoveryLabels.forEach((label, index) => { label.hidden = index !== recoveryStep; });
+        ScrollTrigger?.refresh(true);
+      });
 
       /* ── Cached space background ── */
       const spaceCanvas = document.getElementById('space-canvas');
@@ -2706,8 +3127,16 @@
 
       const projectCards = Array.from(document.querySelectorAll('.project-card'));
       const projectsGrid = document.querySelector('.projects-grid');
-      projectCards.forEach((card, index) => {
-        const activate = () => setEnvironment(environmentThemes[index]);
+      projectCards.forEach((card) => {
+        const example = card.querySelector('.project-example');
+        if (example) {
+          card.addEventListener('click', (event) => {
+            if (event.target.closest('a, button, details') || window.getSelection()?.toString()) return;
+            example.open = !example.open;
+          });
+          example.addEventListener('toggle', () => ScrollTrigger?.refresh(true));
+        }
+        const activate = () => setEnvironment(environmentThemes[card.dataset.project]);
         const deactivate = () => {
           if (!card.contains(document.activeElement)) setEnvironment(defaultEnvironment);
         };

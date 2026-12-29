@@ -1,135 +1,40 @@
-<p align="center">
-  <strong>Christopher Rivera — Programmer, Developer & Robotics Leader</strong><br/>
-  <em>Building projects across security, games, and the web.</em>
-</p>
+# Christopher Rivera
 
-<p align="center">
-  <a href="https://christopher-rivera.me/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fchristopher-rivera.me&style=flat-square&label=Website&color=4a7fff" alt="Website Status" /></a>
-  <a href="https://github.com/chrisriv10/christopher-rivera.me/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Lenis-000000?style=flat-square&logo=lenis&logoColor=white" alt="Lenis" />
-</p>
+**Software Developer · Robotics**
 
----
+Chicago, Illinois
 
-## Features
+[Visit the portfolio](https://christopher-rivera.me/) · [GitHub](https://github.com/chrisriv10) · [LinkedIn](https://www.linkedin.com/in/christopher-rivera-cr/) · [Email](mailto:contact.chrisrivera@proton.me)
 
-- **Animated space background** — Star field with nebulae and shooting stars
-- **Scroll-directed particle sphere** — Adaptive Three.js visual that connects the Hero and About sections
-- **Premium motion system** — Lenis smooth scrolling synchronized with GSAP and ScrollTrigger
-- **Dark theme** — Clean, minimal design with blue accent colors
-- **Multi-language** — English / Spanish toggle
-- **Responsive design** — Works on all screen sizes
-- **SEO optimized** — Open Graph, Twitter Cards, Schema.org JSON-LD, sitemap.xml, robots.txt
+[![Portfolio homepage with the blue particle sphere beside Christopher Rivera's name](images/projects/personal-website.webp)](https://christopher-rivera.me/)
 
----
+## Selected work
 
-## Stats
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **Soterios** | Local desktop security suite for malware scanning, system audits, and maintenance. | [Source](https://github.com/chrisriv10/Soterios) |
+| **RecurSpec** | Tests whether a CLI's recovery instructions resolve the original error. | [Source](https://github.com/chrisriv10/RecurSpec) |
+| **Isles of Inconstance** | Farming, combat, and exploration on a procedurally generated island. | [Play](https://chrisriv10.itch.io/isles-of-inconstance) · [Source](https://github.com/chrisriv10/Isles-of-Inconstance) |
+| **Planetfall** | Multiplayer party game with grappling, repairs, and battles on spherical planets. | [Source](https://github.com/chrisriv10/Planetfall) |
+| **Monty Pythons FRC 2151** | The official website for my FIRST Robotics Competition team. | [Visit](https://frc2151.tech/) · [Source](https://github.com/chrisriv10/montypythons2151.github.io) |
+| **Personal Website** | This bilingual portfolio, with a custom WebGL particle sphere and scroll animation. | [Visit](https://christopher-rivera.me/) |
+| **Codebase Colony** | Turns repositories into explorable isometric settlements. | [Source](https://github.com/chrisriv10/CodebaseColony) |
+| **Web Burrow** | Turns bookmarks into an explorable 3D space. | [Source](https://github.com/chrisriv10/WebBurrow) |
+| **Los Cimientos Website** | An event and booking website for Los Cimientos de Chicago. | [Source](https://github.com/chrisriv10/loscimientos) |
+| **Journey to Bread** | A WebGL experience that follows a grain of wheat from field to loaf. | [Experience](https://chrisriv10.github.io/JourneytoBread/) · [Source](https://github.com/chrisriv10/JourneytoBread) |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GPA-4.0-4a7fff?style=flat-square" alt="4.0 GPA" />
-  <img src="https://img.shields.io/badge/Awards_Won-10%2B-4a7fff?style=flat-square" alt="10+ Awards Won" />
-  <img src="https://img.shields.io/badge/Languages_&_Frameworks-10%2B-4a7fff?style=flat-square" alt="10+ Languages & Frameworks" />
-  <img src="https://img.shields.io/badge/Years_Experience-4%2B-4a7fff?style=flat-square" alt="4+ Years Experience" />
-</p>
+## About the site
 
----
+The portfolio is a single static page with English and Spanish copy and support for reduced motion. Three.js renders the particle sphere, GSAP and ScrollTrigger handle reveals, and Lenis smooths wheel scrolling. The type pairing is Instrument Serif and DM Sans.
 
-## Projects
+The page lives in [index.html](index.html), and the project previews are in [images/projects](images/projects). GitHub Pages serves the site at the domain in [CNAME](CNAME).
 
-| Project | Type | Description | Tech | Links |
-|---------|------|-------------|------|-------|
-| **Soterios** | Featured · Open Source | Local-first desktop security suite — malware scanning, system audits, maintenance | JavaScript, Electron, Node.js | [GitHub](https://github.com/chrisriv10/Soterios) |
-| **Isles of Inconstance** | Featured · Game | Farm, fight, explore a procedurally generated island — every crop, animal, world is unique | Godot, GDScript, Procedural Generation | [Play](https://chrisriv10.itch.io/isles-of-inconstance) · [GitHub](https://github.com/chrisriv10/Isles-of-Inconstance) |
-| **Monty Pythons FRC 2151** | Robotics · Web | Official website for FRC Team 2151 — team info, competition history, season updates | HTML, CSS, JavaScript | [Live](https://frc2151.tech/) · [GitHub](https://github.com/chrisriv10/montypythons2151.github.io) |
-| **Personal Website** | Interactive · Web | This portfolio — cosmic visual system with WebGL, scroll-directed motion | Three.js, GSAP, Lenis | [Live](https://christopher-rivera.me) · [GitHub](https://github.com/chrisriv10/christopher-rivera.me) |
-| **Codebase Colony** | Dev Tool · Desktop | Turns a real repository into an explorable isometric settlement — code as city | TypeScript, Electron, React | [GitHub](https://github.com/chrisriv10/CodebaseColony) |
-| **Web Burrow** | Desktop · 3D Web | Local-first 3D space that turns bookmarks into a cozy explorable world | TypeScript, React, Three.js | [GitHub](https://github.com/chrisriv10/WebBurrow) |
-| **Los Cimientos Website** | Business · Web | Event website for Los Cimientos de Chicago — group showcase, booking | HTML, CSS, JavaScript | [GitHub](https://github.com/chrisriv10/loscimientos) |
-| **Planetfall** | Game · Multiplayer | Browser-based 3D party game on spherical planets — grapple, repair, blast rivals | TypeScript, Three.js, Socket.IO | [GitHub](https://github.com/chrisriv10/Planetfall) |
-| **Journey to Bread** | WebGL · Experience | Scroll-driven WebGL passage from field to loaf — nine transformations of one grain | Three.js, GSAP, TypeScript | [Live](https://chrisriv10.github.io/JourneytoBread/) · [GitHub](https://github.com/chrisriv10/JourneytoBread) |
+### Local preview
 
----
+Run this from the repository root, then open [localhost:8000](http://localhost:8000/).
 
-## Skills
-
-<div align="center">
-
-| Skill | Description |
-|-------|-------------|
-| **Java & Kotlin** | Building structured, object-oriented applications for robotics, desktop, and backend systems |
-| **TypeScript & JavaScript** | Developing type-safe, scalable front-end and full-stack applications with modern tooling |
-| **Python** | Automating workflows, scripting robotics controls, and building data-driven tools |
-| **C++ & Systems** | Writing performance-critical code for robotics, game engines, and embedded contexts |
-| **Web Fundamentals** | Crafting semantic HTML, responsive CSS layouts, and accessible interfaces from the ground up |
-| **CI/CD & DevOps** | Automating builds, tests, and deployments with GitHub Actions and modern tooling |
-| **Git & Version Control** | Managing repositories, branching strategies, and collaborative workflows across teams |
-| **Problem Solving & Debugging** | Deconstructing complex issues, tracing root causes, and iterating until the solution sticks |
-| **Leadership & Teamwork** | Guiding teams, coordinating cross-functional efforts, and delivering projects through collaboration |
-
-</div>
-
----
-
-## Stack
-
-| Category | Technologies |
-|----------|--------------|
-| **Core** | HTML5, CSS3 (custom properties, Grid, Flexbox), Vanilla JavaScript (ES6+) |
-| **Animation & Motion** | GSAP + ScrollTrigger, Lenis (smooth scroll) |
-| **3D Graphics** | Three.js — custom shaders, particle systems, post-processing |
-| **Fonts** | Playfair Display (headings), DM Sans (UI/body) via Google Fonts |
-| **Icons** | Font Awesome 6.5 (CDN, print-optimized loading) |
-| **SEO & Meta** | Open Graph, Twitter Cards, Schema.org `ProfilePage` + `Person` JSON-LD, canonical URLs, `sitemap.xml`, `robots.txt` |
-| **Deployment** | GitHub Pages (custom domain: `christopher-rivera.me`) |
-| **Performance** | `preconnect` hints, `media="print"` onload pattern for Font Awesome, `prefers-reduced-motion` respect |
-
----
-
-## Project Structure
-
-```
-├── index.html             # Single-file app (HTML + embedded CSS + JS)
-├── images/
-│   ├── favicon.png
-│   └── og.png             # Open Graph / Twitter Card image (1731×909)
-├── robots.txt
-├── sitemap.xml
-├── CNAME                  # Custom domain for GitHub Pages
-├── LICENSE
-└── README.md
+```sh
+python -m http.server 8000
 ```
 
-> **Note:** All styles and scripts are embedded in `index.html` for zero-dependency deployment and optimal caching on GitHub Pages.
-
----
-
-## Sections
-
-- **Hero** — Animated particle sphere, name, title, CTA
-- **About** — Bio, stats, tech stack cloud
-- **Extracurriculars** — Robotics leadership, competitions, volunteering
-- **Projects** — 9 featured projects with visual cards, tech tags, live/GitHub links
-- **Skills** — 9 categorized skills with icons and descriptions
-- **Contact** — Email, GitHub, LinkedIn, Instagram
-
----
-
-## Deployment
-
-Deployed to **GitHub Pages** with custom domain `christopher-rivera.me` via `CNAME`.
-
-- **Live site**: https://christopher-rivera.me/
-- **Custom domain**: Configured via `CNAME` file
-
----
-
-## License
-
-MIT — see [LICENSE](LICENSE).
-
-**Copyright © 2026 Christopher Rivera**
+[MIT License](LICENSE)
